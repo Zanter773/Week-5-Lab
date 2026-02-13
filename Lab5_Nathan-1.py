@@ -9,11 +9,8 @@ import random
 loopcheck = "y"
 while loopcheck != "n":
     #Creates the rolls and lists them out
-    #firstValue = random.randint(1,6)
-    #secondValue = random.randint(1,6)
-
-    firstValue = int(input("First Roll: "))
-    secondValue = int(input("Second Roll: "))
+    firstValue = random.randint(1,6)
+    secondValue = random.randint(1,6)
     print(f'{firstValue} {secondValue}')    
 
     total = firstValue + secondValue
