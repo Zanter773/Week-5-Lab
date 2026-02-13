@@ -6,12 +6,14 @@ Rolls 2 dice and tells you the term of them
 """
 import random
 
-loopcheck = 1
-while loopcheck == 1:
-    # Creates the rolls and lists them out
-    firstValue = random.randint(1,6)
-    secondValue = random.randint(1,6)
+loopcheck = "y"
+while loopcheck != "n":
+    #Creates the rolls and lists them out
+    #firstValue = random.randint(1,6)
+    #secondValue = random.randint(1,6)
 
+    firstValue = int(input("First Roll: "))
+    secondValue = int(input("Second Roll: "))
     print(f'{firstValue} {secondValue}')    
 
     total = firstValue + secondValue
@@ -27,7 +29,7 @@ while loopcheck == 1:
         print("Little Pheobe!")
     elif total == 6 and firstValue == 3:
         print("Jimmy Hicks from the Sticks!")
-    elif total == 7 and firstValue == 1 or firstValue == 6:
+    elif total == 7 and (firstValue == 1 or firstValue == 6):
         print("Six Ace!")
     elif total == 8 and firstValue == 4:
         print("Eighter from Decatur!")
@@ -41,4 +43,4 @@ while loopcheck == 1:
         print("Boxcars!")
     else:
         print("No term for that roll!")
-    loopcheck = int(input("Would you like to try again? Input 1 for yes or 0 for no. "))
+    loopcheck = input("Would you like to continue? Press 'y' for yes, or 'n' for no. \n")
